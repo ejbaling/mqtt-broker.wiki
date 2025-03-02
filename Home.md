@@ -12,4 +12,4 @@ NOTE: to get the latest version (thanks @spodnet): `sudo curl -L https://github.
 ## How to run docker compose in Amazon Linux 2
 ```
 sudo `which docker-compose` up -d
-
+```
