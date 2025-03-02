@@ -24,3 +24,4 @@ sudo `which docker-compose` up -d
 ```
 mkdir /emqx_data /emqx_log
 chmod -R 777 emqx_data/ emqx_log/
+```
