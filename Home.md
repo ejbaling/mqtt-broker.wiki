@@ -19,3 +19,8 @@ sudo curl -L https://github.com/docker/compose/releases/latest/download/docker-c
 ```
 sudo `which docker-compose` up -d
 ```
+
+## Persist Data
+```
+mkdir /emqx_data /emqx_log
+chmod -R 777 emqx_data/ emqx_log/
