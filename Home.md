@@ -18,6 +18,7 @@ sudo curl -L https://github.com/docker/compose/releases/latest/download/docker-c
 ## How to run docker compose in Amazon Linux 2
 ```
 sudo `which docker-compose` up -d
+sudo  `which docker-compose` down
 ```
 
 ## Persist Data
