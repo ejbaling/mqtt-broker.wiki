@@ -23,6 +23,6 @@ sudo  `which docker-compose` down
 
 ## Persist Data
 ```
-mkdir /emqx_data /emqx_log
+mkdir emqx_data emqx_log
 chmod -R 777 emqx_data/ emqx_log/
 ```
